@@ -1,0 +1,33 @@
+{
+  "model_type": "Hybrid Multi-Output Ensemble",
+  "features": [
+    "aod",
+    "humidity",
+    "temp",
+    "wind_speed",
+    "hour_sin",
+    "hour_cos",
+    "month",
+    "aod_temp",
+    "wind_hum",
+    "is_rush_hour",
+    "is_winter",
+    "aod_sq",
+    "temp_sq"
+  ],
+  "metrics": {
+    "r2_mean": 0.9680122658350245,
+    "individual_r2": {
+      "pm2_5": 0.9633576853859002,
+      "pm10": 0.9633012175323635,
+      "aqi": 0.9635693881202404,
+      "no2": 0.9635082077095833,
+      "so2": 0.9635019712731041,
+      "co": 0.9633576853859002,
+      "o3": 0.9635019712731041,
+      "nh3": 1.0
+    }
+  },
+  "trained_at": "2026-02-09T18:13:00.834696",
+  "dataset_size": 250
+}

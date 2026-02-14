@@ -1,0 +1,194 @@
+city,station,timestamp,aod,humidity,temp,wind_speed,hour,month,pm2_5_actual,pm10_actual,aqi_actual,no2_actual
+New Delhi,"CPCB Station: Alipur, Delhi - DPCC",2026-02-09T13:09:21.890632,0.886,31,23.05,1.54,13,2,242.0,246.0,393,60.0
+New Delhi,"CPCB Station: Anand Vihar, Delhi - DPCC",2026-02-09T13:09:24.616375,0.1,31,23.05,1.54,13,2,274.0,308.0,404,63.0
+New Delhi,"CPCB Station: Bawana, Delhi - DPCC",2026-02-09T13:09:26.946625,0.872,31,23.05,1.54,13,2,263.0,173.0,402,29.0
+New Delhi,"CPCB Station: NSIT Dwarka, Delhi - CPCB",2026-02-09T13:09:28.677792,0.56,31,23.05,1.54,13,2,189.0,144.0,353,28.0
+New Delhi,"CPCB Station: Najafgarh, Delhi - DPCC",2026-02-09T13:09:30.392174,0.395,31,23.05,1.54,13,2,172.0,107.0,340,101.0
+New Delhi,"CPCB Station: Narela, Delhi - DPCC",2026-02-09T13:09:33.153810,0.845,31,23.05,1.54,13,2,250.0,190.0,400,38.0
+New Delhi,"CPCB Station: Nehru Nagar, Delhi - DPCC",2026-02-09T13:09:34.701433,1.186,31,23.05,1.54,13,2,285.0,210.0,405,91.0
+New Delhi,"CPCB Station: Jahangirpuri, Delhi - DPCC",2026-02-09T13:09:36.495198,0.1,31,23.05,1.54,13,2,268.0,222.0,403,130.0
+New Delhi,"CPCB Station: Jawaharlal Nehru Stadium, Delhi - DPCC",2026-02-09T13:09:37.933598,0.526,31,23.05,1.54,13,2,234.0,228.0,387,83.0
+New Delhi,"CPCB Station: Lodhi Road, Delhi - IMD",2026-02-09T13:09:39.746718,0.35,31,23.05,1.54,13,2,134.0,152.0,310,43.0
+New Delhi,"CPCB Station: Major Dhyan Chand National Stadium, Delhi - DPCC",2026-02-09T13:09:41.475748,0.379,31,23.05,1.54,13,2,172.0,155.0,340,107.0
+New Delhi,"CPCB Station: Mandir Marg, Delhi - DPCC",2026-02-09T13:09:43.216186,0.581,31,23.05,1.54,13,2,142.0,150.0,317,86.0
+New Delhi,"CPCB Station: Okhla Phase-2, Delhi - DPCC",2026-02-09T13:09:44.793858,0.1,31,23.05,1.54,13,2,249.0,213.0,399,131.0
+New Delhi,"CPCB Station: Patparganj, Delhi - DPCC",2026-02-09T13:09:46.398828,0.52,31,23.05,1.54,13,2,230.0,197.0,384,97.0
+New Delhi,"CPCB Station: CRRI Mathura Road, Delhi - IMD",2026-02-09T13:09:47.804185,0.1,31,23.05,1.54,13,2,215.0,201.0,373,36.0
+New Delhi,"CPCB Station: DTU, Delhi - CPCB",2026-02-09T13:09:49.453232,0.561,31,23.05,1.54,13,2,226.0,0.0,381,45.0
+New Delhi,"CPCB Station: Dwarka-Sector 8, Delhi - DPCC ",2026-02-09T13:09:51.229439,0.275,31,23.05,1.54,13,2,243.0,186.0,394,93.0
+New Delhi,"CPCB Station: Sirifort, Delhi - CPCB",2026-02-09T13:09:53.114402,0.532,31,23.05,1.54,13,2,244.0,217.0,395,35.0
+New Delhi,"CPCB Station: Sonia Vihar, Delhi - DPCC",2026-02-09T13:09:54.746635,0.225,31,23.05,1.54,13,2,240.0,220.0,392,53.0
+New Delhi,"CPCB Station: Sri Aurobindo Marg, Delhi - DPCC",2026-02-09T13:09:58.550662,0.1,31,23.05,1.54,13,2,134.0,137.0,310,34.0
+New Delhi,"CPCB Station: Punjabi Bagh, Delhi - DPCC",2026-02-09T13:10:00.043547,0.1,31,23.05,1.54,13,2,249.0,189.0,399,52.0
+New Delhi,"CPCB Station: Pusa, Delhi - DPCC",2026-02-09T13:10:02.142282,0.525,31,23.05,1.54,13,2,228.0,164.0,383,77.0
+New Delhi,"CPCB Station: Pusa, Delhi - IMD",2026-02-09T13:10:03.652936,0.616,31,23.05,1.54,13,2,165.0,149.0,334,123.0
+New Delhi,"CPCB Station: IHBAS, Dilshad Garden, Delhi - CPCB",2026-02-09T13:10:05.469450,1.155,31,23.05,1.54,13,2,116.0,141.0,286,67.0
+New Delhi,"CPCB Station: IIT Delhi, Delhi - IITM",2026-02-09T13:10:06.965882,0.495,31,23.05,1.54,13,2,186.0,159.0,350,48.0
+New Delhi,"CPCB Station: Rohini, Delhi - DPCC",2026-02-09T13:10:08.497683,0.682,31,23.05,1.54,13,2,272.0,262.0,403,56.0
+New Delhi,"CPCB Station: Shadipur, Delhi - CPCB",2026-02-09T13:10:13.980526,0.755,31,23.05,1.54,13,2,304.0,206.0,408,102.0
+New Delhi,"CPCB Station: R K Puram, Delhi - DPCC",2026-02-09T13:10:15.737229,0.29,31,23.05,1.54,13,2,279.0,206.0,404,64.0
+New Delhi,"CPCB Station: Wazirpur, Delhi - DPCC",2026-02-09T13:10:17.325715,0.801,31,23.05,1.54,13,2,270.0,277.0,403,209.0
+New Delhi,"CPCB Station: Ashok Vihar, Delhi - DPCC",2026-02-09T13:10:18.849609,0.841,31,23.05,1.54,13,2,260.0,211.0,402,82.0
+New Delhi,"CPCB Station: ITO, Delhi - CPCB",2026-02-09T13:10:21.379988,0.78,31,23.05,1.54,13,2,234.0,143.0,387,63.0
+New Delhi,"CPCB Station: Chandni Chowk, Delhi - IITM",2026-02-09T13:10:22.846908,0.392,31,23.05,1.54,13,2,205.0,180.0,365,34.0
+New Delhi,"CPCB Station: Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-02-09T13:10:24.514687,0.368,31,23.05,1.54,13,2,238.0,171.0,390,54.0
+New Delhi,"CPCB Station: IGI Airport (T3), Delhi - IMD",2026-02-09T13:10:26.073465,0.646,31,23.05,1.54,13,2,172.0,188.0,340,85.0
+New Delhi,"CPCB Station: Vivek Vihar, Delhi - DPCC",2026-02-09T13:10:30.912664,0.324,31,23.05,1.54,13,2,248.0,198.0,398,70.0
+New Delhi,"CPCB Station: Mundka, Delhi - DPCC",2026-02-09T13:10:34.911993,0.791,31,23.05,1.54,13,2,277.0,284.0,404,97.0
+New Delhi,"CPCB Station: Aya Nagar, Delhi - IMD",2026-02-09T13:10:37.388538,0.341,31,23.05,1.54,13,2,166.0,176.0,335,56.0
+Delhi,System Failure (Mock Data),2026-02-09T13:10:51.375254,0.374,31,23.05,1.54,13,2,60.0,100.0,120,40.0
+Mumbai,"CPCB Station: Borivali East, Mumbai - IITM",2026-02-09T13:10:55.019329,0.476,38,31.14,5.66,13,2,85.0,107.0,182,0.0
+Mumbai,"CPCB Station: Borivali East, Mumbai - MPCB",2026-02-09T13:10:56.445760,0.533,38,31.14,5.66,13,2,41.0,61.0,67,0.0
+Mumbai,"CPCB Station: Vile Parle West, Mumbai - MPCB",2026-02-09T13:10:58.104704,0.252,38,31.14,5.66,13,2,82.0,115.0,172,11.0
+Mumbai,"CPCB Station: Kandivali East, Mumbai - MPCB",2026-02-09T13:11:01.417585,0.1,38,31.14,5.66,13,2,32.0,124.0,116,30.0
+Mumbai,"CPCB Station: Kandivali West, Mumbai - BMC",2026-02-09T13:11:03.664772,0.427,38,31.14,5.66,13,2,88.0,119.0,193,0.0
+Mumbai,"CPCB Station: Kherwadi_Bandra East, Mumbai - MPCB",2026-02-09T13:11:05.302993,0.125,38,31.14,5.66,13,2,104.0,121.0,245,0.0
+Mumbai,"CPCB Station: Kurla, Mumbai - MPCB",2026-02-09T13:11:06.690495,0.461,38,31.14,5.66,13,2,90.0,113.0,200,7.0
+Mumbai,"CPCB Station: Malad West, Mumbai - IITM",2026-02-09T13:11:08.343651,0.584,38,31.14,5.66,13,2,90.0,140.0,200,72.0
+Mumbai,"CPCB Station: Powai, Mumbai - MPCB",2026-02-09T13:11:09.857988,0.121,38,31.14,5.66,13,2,68.0,72.0,124,8.0
+Mumbai,"CPCB Station: Sewri, Mumbai - BMC",2026-02-09T13:11:11.358453,0.748,38,31.14,5.66,13,2,102.0,111.0,238,85.0
+Mumbai,"CPCB Station: Shivaji Nagar, Mumbai - BMC",2026-02-09T13:11:12.972471,1.077,38,31.14,5.66,13,2,88.0,131.0,193,16.0
+Mumbai,"CPCB Station: Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",2026-02-09T13:11:14.870535,0.545,38,31.14,5.66,13,2,131.0,130.0,308,1.0
+Mumbai,"CPCB Station: Deonar, Mumbai - IITM",2026-02-09T13:11:16.458841,0.387,38,31.14,5.66,13,2,110.0,141.0,265,37.0
+Mumbai,"CPCB Station: Ghatkopar, Mumbai - BMC",2026-02-09T13:11:19.462254,0.204,38,31.14,5.66,13,2,118.0,0.0,293,0.0
+Mumbai,"CPCB Station: Chakala-Andheri East, Mumbai - IITM",2026-02-09T13:11:23.504237,0.185,38,31.14,5.66,13,2,105.0,122.0,248,74.0
+Mumbai,"CPCB Station: Mulund West, Mumbai - MPCB",2026-02-09T13:11:26.254610,0.692,38,31.14,5.66,13,2,92.0,0.0,204,20.0
+Mumbai,"CPCB Station: Mazgaon, Mumbai - IITM",2026-02-09T13:11:27.924300,0.423,38,31.14,5.66,13,2,106.0,102.0,252,0.0
+Mumbai,"CPCB Station: Chembur, Mumbai - MPCB",2026-02-09T13:11:29.596406,0.901,38,31.14,5.66,13,2,84.0,106.0,179,43.0
+Mumbai,"CPCB Station: Sion, Mumbai - MPCB",2026-02-09T13:11:31.084023,1.048,38,31.14,5.66,13,2,91.0,138.0,201,32.0
+Mumbai,"CPCB Station: Mindspace-Malad West, Mumbai - MPCB",2026-02-09T13:11:32.615561,0.476,38,31.14,5.66,13,2,90.0,107.0,200,49.0
+Mumbai,"CPCB Station: Byculla, Mumbai - BMC",2026-02-09T13:11:34.064414,0.1,38,31.14,5.66,13,2,110.0,104.0,265,87.0
+Bengaluru,System Failure (Mock Data),2026-02-09T13:11:37.890254,0.217,38,27.33,6.71,13,2,60.0,100.0,120,40.0
+Chennai,"CPCB Station: Kodungaiyur, Chennai - TNPCB",2026-02-09T13:11:44.256482,0.644,53,29.4,4.12,13,2,119.0,104.0,296,14.0
+Chennai,"CPCB Station: Manali Village, Chennai - TNPCB",2026-02-09T13:11:46.142400,0.414,53,29.4,4.12,13,2,91.0,81.0,201,5.0
+Chennai,"CPCB Station: Perungudi, Chennai - TNPCB",2026-02-09T13:11:48.338461,0.489,53,29.4,4.12,13,2,104.0,95.0,245,6.0
+Chennai,"CPCB Station: Royapuram, Chennai - TNPCB",2026-02-09T13:11:51.026036,0.761,53,29.4,4.12,13,2,101.0,83.0,235,24.0
+Chennai,"CPCB Station: Arumbakkam, Chennai - TNPCB",2026-02-09T13:11:54.540799,0.256,53,29.4,4.12,13,2,137.0,118.0,313,14.0
+Kolkata,"CPCB Station: Ballygunge, Kolkata - WBPCB",2026-02-09T13:11:58.606983,0.874,31,25.96,5.66,13,2,190.0,130.0,353,53.0
+Kolkata,"CPCB Station: Bidhannagar, Kolkata - WBPCB",2026-02-09T13:12:00.562722,0.252,31,25.96,5.66,13,2,103.0,102.0,241,13.0
+Kolkata,"CPCB Station: Jadavpur, Kolkata - WBPCB",2026-02-09T13:12:03.476369,0.253,31,25.96,5.66,13,2,187.0,133.0,351,35.0
+Kolkata,"CPCB Station: Rabindra Bharati University, Kolkata - WBPCB",2026-02-09T13:12:06.696897,0.572,31,25.96,5.66,13,2,146.0,138.0,320,96.0
+Kolkata,"CPCB Station: Fort William, Kolkata - WBPCB",2026-02-09T13:12:08.075951,1.01,31,25.96,5.66,13,2,99.0,92.0,228,21.0
+Kolkata,"CPCB Station: Victoria, Kolkata - WBPCB",2026-02-09T13:12:09.563407,0.1,31,25.96,5.66,13,2,137.0,146.0,313,47.0
+Kolkata,"CPCB Station: Rabindra Sarobar, Kolkata - WBPCB",2026-02-09T13:12:11.042943,0.481,31,25.96,5.66,13,2,82.0,100.0,172,75.0
+Hyderabad,"CPCB Station: Bollaram Industrial Area, Hyderabad - TSPCB",2026-02-09T13:12:14.686878,0.6,24,28.26,4.63,13,2,70.0,83.0,131,29.0
+Hyderabad,"CPCB Station: Central University, Hyderabad - TSPCB",2026-02-09T13:12:16.391836,0.473,24,28.26,4.63,13,2,48.0,38.0,79,36.0
+Hyderabad,"CPCB Station: Kompally Municipal Office, Hyderabad - TSPCB",2026-02-09T13:12:18.430346,0.1,24,28.26,4.63,13,2,49.0,68.0,81,11.0
+Hyderabad,"CPCB Station: Nacharam_TSIIC IALA, Hyderabad - TSPCB",2026-02-09T13:12:20.624241,0.1,24,28.26,4.63,13,2,55.0,74.0,91,11.0
+Hyderabad,"CPCB Station: New Malakpet, Hyderabad - TSPCB",2026-02-09T13:12:22.360472,0.669,24,28.26,4.63,13,2,52.0,84.0,86,15.0
+Hyderabad,"CPCB Station: Ramachandrapuram, Hyderabad - TSPCB",2026-02-09T13:12:24.152950,0.727,24,28.26,4.63,13,2,50.0,81.0,83,14.0
+Hyderabad,"CPCB Station: ECIL Kapra, Hyderabad - TSPCB",2026-02-09T13:12:25.743462,0.429,24,28.26,4.63,13,2,60.0,79.0,100,28.0
+Hyderabad,"CPCB Station: IITH Kandi, Hyderabad - TSPCB",2026-02-09T13:12:27.189541,0.179,24,28.26,4.63,13,2,56.0,81.0,93,17.0
+Hyderabad,"CPCB Station: Kokapet, Hyderabad - TSPCB",2026-02-09T13:12:28.794934,0.125,24,28.26,4.63,13,2,63.0,92.0,107,13.0
+Hyderabad,"CPCB Station: Somajiguda, Hyderabad - TSPCB",2026-02-09T13:12:30.249191,0.244,24,28.26,4.63,13,2,61.0,92.0,101,16.0
+Hyderabad,"CPCB Station: Zoo Park, Hyderabad - TSPCB",2026-02-09T13:12:32.312004,0.1,24,28.26,4.63,13,2,102.0,123.0,238,11.0
+Hyderabad,"CPCB Station: ICRISAT Patancheru, Hyderabad - TSPCB",2026-02-09T13:12:33.787779,0.6,24,28.26,4.63,13,2,61.0,75.0,101,6.0
+Hyderabad,"CPCB Station: IDA Pashamylaram, Hyderabad - TSPCB",2026-02-09T13:12:35.371183,0.583,24,28.26,4.63,13,2,97.0,68.0,221,7.0
+Hyderabad,"CPCB Station: Sanathnagar, Hyderabad - TSPCB",2026-02-09T13:12:36.943979,0.48,24,28.26,4.63,13,2,57.0,0.0,97,78.0
+Pune,"CPCB Station: Bhosari, Pune - IITM",2026-02-09T13:12:40.432024,0.246,99,31.75,0.45,13,2,127.0,133.0,305,11.0
+Pune,"CPCB Station: Mhada Colony, Pune - IITM",2026-02-09T13:12:42.042199,0.152,99,31.75,0.45,13,2,191.0,212.0,354,89.0
+Pune,"CPCB Station: Revenue Colony-Shivajinagar, Pune - IITM",2026-02-09T13:12:43.492138,0.55,99,31.75,0.45,13,2,129.0,126.0,307,81.0
+Pune,"CPCB Station: Katraj Dairy, Pune - MPCB",2026-02-09T13:12:44.951302,0.682,99,31.75,0.45,13,2,74.0,104.0,145,35.0
+Pune,"CPCB Station: Transport Nagar-Nigdi, Pune - IITM",2026-02-09T13:12:46.720716,0.736,99,31.75,0.45,13,2,164.0,108.0,334,61.0
+Pune,"CPCB Station: Dhankawadi, Pune - IITM",2026-02-09T13:12:49.418186,0.532,99,31.75,0.45,13,2,115.0,120.0,282,61.0
+Pune,"CPCB Station: Panchawati_Pashan, Pune - IITM",2026-02-09T13:12:50.897517,0.1,99,31.75,0.45,13,2,111.0,101.0,269,19.0
+Ahmedabad,"CPCB Station: Gyaspur, Ahmedabad - IITM",2026-02-09T13:12:54.548491,0.731,21,29.02,3.09,13,2,203.0,0.0,363,113.0
+Ahmedabad,"CPCB Station: SAC ISRO Satellite, Ahmedabad - IITM",2026-02-09T13:12:56.139275,0.422,21,29.02,3.09,13,2,157.0,146.0,328,25.0
+Ahmedabad,"CPCB Station: SVPI Airport Hansol, Ahmedabad - IITM",2026-02-09T13:12:57.648281,0.519,21,29.02,3.09,13,2,109.0,157.0,262,84.0
+Ahmedabad,"CPCB Station: Rakhial, Ahmedabad - IITM",2026-02-09T13:12:59.328874,0.639,21,29.02,3.09,13,2,133.0,144.0,310,50.0
+Ahmedabad,"CPCB Station: Maninagar, Ahmedabad - GPCB",2026-02-09T13:13:00.720246,0.671,21,29.02,3.09,13,2,114.0,106.0,279,102.0
+Ahmedabad,"CPCB Station: Raikhad, Ahmedabad - IITM",2026-02-09T13:13:02.248432,0.441,21,29.02,3.09,13,2,127.0,166.0,305,99.0
+Jaipur,"CPCB Station: Mansarovar Sector-12, Jaipur - RSPCB",2026-02-09T13:13:08.177807,0.389,35,23.72,3.09,13,2,106.0,161.0,252,52.0
+Jaipur,"CPCB Station: Police Commissionerate, Jaipur - RSPCB",2026-02-09T13:13:09.834424,0.356,35,23.72,3.09,13,2,125.0,104.0,304,135.0
+Jaipur,"CPCB Station: RIICO Sitapura, Jaipur - RSPCB",2026-02-09T13:13:12.412773,0.586,35,23.72,3.09,13,2,179.0,169.0,345,82.0
+Jaipur,"CPCB Station: Shastri Nagar, Jaipur - RSPCB",2026-02-09T13:13:13.977132,0.54,35,23.72,3.09,13,2,114.0,137.0,279,63.0
+Jaipur,"CPCB Station: Sector-2 Murlipura, Jaipur - RSPCB",2026-02-09T13:13:15.542636,0.1,35,23.72,3.09,13,2,87.0,112.0,189,54.0
+Jaipur,"CPCB Station: Adarsh Nagar, Jaipur - RSPCB",2026-02-09T13:13:17.068495,0.664,35,23.72,3.09,13,2,166.0,107.0,335,39.0
+Lucknow,"CPCB Station: Kendriya Vidyalaya, Lucknow - CPCB",2026-02-09T13:13:22.422090,0.1,33,24.02,1.03,13,2,150.0,147.0,323,28.0
+Lucknow,"CPCB Station: Kukrail Picnic Spot-1, Lucknow - UPPCB",2026-02-09T13:13:24.157367,0.616,33,24.02,1.03,13,2,42.0,46.0,69,32.0
+Lucknow,"CPCB Station: Lalbagh, Lucknow - CPCB",2026-02-09T13:13:25.915670,0.187,33,24.02,1.03,13,2,142.0,254.0,317,52.0
+Lucknow,"CPCB Station: B R Ambedkar University, Lucknow - UPPCB",2026-02-09T13:13:27.510581,0.528,33,24.02,1.03,13,2,62.0,68.0,104,12.0
+Lucknow,"CPCB Station: Gomti Nagar, Lucknow - UPPCB",2026-02-09T13:13:29.053025,1.052,33,24.02,1.03,13,2,137.0,81.0,313,7.0
+Lucknow,"CPCB Station: Talkatora District Industries Center, Lucknow - CPCB",2026-02-09T13:13:30.560666,0.624,33,24.02,1.03,13,2,201.0,133.0,362,43.0
+Kanpur,"CPCB Station: NSI Kalyanpur, Kanpur - UPPCB",2026-02-09T13:13:39.901290,0.334,19,30.49,0.98,13,2,104.0,116.0,245,25.0
+Kanpur,"CPCB Station: Nehru Nagar, Kanpur - UPPCB",2026-02-09T13:13:43.007181,0.768,19,30.49,0.98,13,2,150.0,96.0,323,53.0
+Kanpur,"CPCB Station: FTI Kidwai Nagar, Kanpur - UPPCB",2026-02-09T13:13:44.720677,0.753,19,30.49,0.98,13,2,96.0,121.0,218,27.0
+Nagpur,"CPCB Station: Ambazari, Nagpur - MPCB",2026-02-09T13:13:49.435433,1.029,19,30.49,0.98,13,2,111.0,106.0,269,34.0
+Nagpur,"CPCB Station: Opp GPO Civil Lines, Nagpur - MPCB",2026-02-09T13:13:50.977750,0.178,19,30.49,0.98,13,2,116.0,115.0,286,26.0
+Nagpur,"CPCB Station: Ram Nagar, Nagpur - MPCB",2026-02-09T13:13:52.590559,0.401,19,30.49,0.98,13,2,107.0,114.0,255,27.0
+Nagpur,"CPCB Station: Mahal, Nagpur - MPCB",2026-02-09T13:13:54.052065,0.426,19,30.49,0.98,13,2,125.0,128.0,304,43.0
+Indore,"CPCB Station: Chhoti Gwaltoli, Indore - MPPCB",2026-02-09T13:14:05.925517,0.791,19,30.49,0.98,13,2,80.0,104.0,165,99.0
+Indore,"CPCB Station: Maguda Nagar, Indore - IMC",2026-02-09T13:14:07.473629,0.1,19,30.49,0.98,13,2,91.0,62.0,201,18.0
+Indore,"CPCB Station: Residency Area, Indore - IMC",2026-02-09T13:14:09.060259,0.988,19,30.49,0.98,13,2,61.0,72.0,101,28.0
+Indore,"CPCB Station: Airport Area, Indore - IMC",2026-02-09T13:14:10.535704,0.1,19,30.49,0.98,13,2,161.0,98.0,331,76.0
+Indore,"CPCB Station: Regional Park, Indore - IMC",2026-02-09T13:14:13.720678,0.565,60,25.0,5.0,13,2,84.0,0.0,179,20.0
+Thane,"CPCB Station: Kasarvadavali, Thane - MPCB",2026-02-09T13:14:17.910740,0.439,19,30.49,0.98,13,2,52.0,90.0,90,66.0
+Thane,"CPCB Station: Upvan Fort, Thane - MPCB",2026-02-09T13:14:19.396978,0.529,19,30.49,0.98,13,2,92.0,118.0,204,33.0
+Bhopal,"CPCB Station: Idgah Hills, Bhopal - MPPCB",2026-02-09T13:14:23.620815,0.812,19,30.49,0.98,13,2,55.0,92.0,92,31.0
+Bhopal,"CPCB Station: Paryavaran Parisar, Bhopal - MPPCB",2026-02-09T13:14:25.187194,0.546,19,30.49,0.98,13,2,106.0,121.0,252,53.0
+Bhopal,"CPCB Station: T T Nagar, Bhopal - MPPCB",2026-02-09T13:14:26.713502,0.1,19,30.49,0.98,13,2,59.0,97.0,98,41.0
+Visakhapatnam,"CPCB Station: GVM Corporation, Visakhapatnam - APPCB",2026-02-09T13:14:32.863477,0.521,19,30.49,0.98,13,2,139.0,149.0,314,59.0
+Patna,"CPCB Station: Govt. High School Shikarpur, Patna - BSPCB",2026-02-09T13:14:36.598477,0.395,19,30.49,0.98,13,2,18.0,169.0,146,31.0
+Patna,"CPCB Station: IGSC Planetarium Complex, Patna - BSPCB",2026-02-09T13:14:38.369234,0.1,19,30.49,0.98,13,2,128.0,0.0,306,2.0
+Patna,"CPCB Station: Muradpur, Patna - BSPCB",2026-02-09T13:14:40.104393,0.258,19,30.49,0.98,13,2,69.0,155.0,136,18.0
+Patna,"CPCB Station: Rajbansi Nagar, Patna - BSPCB",2026-02-09T13:14:41.763485,0.39,19,30.49,0.98,13,2,91.0,103.0,201,28.0
+Patna,"CPCB Station: Samanpura, Patna - BSPCB",2026-02-09T13:14:43.662500,0.1,19,30.49,0.98,13,2,80.0,134.0,165,19.0
+Patna,"CPCB Station: DRM Office Danapur, Patna - BSPCB",2026-02-09T13:14:45.412984,0.768,19,30.49,0.98,13,2,77.0,141.0,155,51.0
+Vadodara,"CPCB Station: Bapunagar, Vadodara - Nexteng Enviro",2026-02-09T13:14:57.033053,0.952,19,30.49,0.98,13,2,123.0,98.0,302,16.0
+Ghaziabad,System Failure (Mock Data),2026-02-09T13:15:16.065018,0.389,19,30.49,0.98,13,2,60.0,100.0,120,40.0
+Ludhiana,"CPCB Station: Punjab Agricultural University, Ludhiana - PPCB",2026-02-09T13:15:19.479353,0.868,19,30.49,0.98,13,2,62.0,74.0,104,54.0
+Agra,"CPCB Station: Manoharpur, Agra - UPPCB",2026-02-09T13:15:26.786256,0.1,19,30.49,0.98,13,2,77.0,90.0,155,26.0
+Agra,"CPCB Station: Rohta, Agra - UPPCB",2026-02-09T13:15:28.467982,0.286,19,30.49,0.98,13,2,84.0,139.0,179,15.0
+Agra,"CPCB Station: Sanjay Palace, Agra - UPPCB",2026-02-09T13:15:30.218946,0.477,19,30.49,0.98,13,2,154.0,118.0,326,6.0
+Agra,"CPCB Station: Shastripuram, Agra - UPPCB",2026-02-09T13:15:31.908268,0.795,19,30.49,0.98,13,2,56.0,69.0,93,36.0
+Agra,"CPCB Station: Shahjahan Garden, Agra - UPPCB",2026-02-09T13:15:33.375627,0.57,19,30.49,0.98,13,2,67.0,153.0,135,11.0
+Nashik,"CPCB Station: MIDC Ambad, Nashik - MPCB",2026-02-09T13:15:41.028884,0.38,19,30.49,0.98,13,2,73.0,130.0,141,27.0
+Nashik,"CPCB Station: Gangapur Road, Nashik - MPCB",2026-02-09T13:15:46.217510,0.909,19,30.49,0.98,13,2,83.0,117.0,176,5.0
+Nashik,"CPCB Station: Hirawadi, Nashik - MPCB",2026-02-09T13:15:47.875909,0.627,19,30.49,0.98,13,2,94.0,94.0,211,18.0
+Nashik,"CPCB Station: Pandav Nagari, Nashik - MPCB",2026-02-09T13:15:49.698583,0.74,19,30.49,0.98,13,2,90.0,105.0,200,54.0
+Faridabad,"CPCB Station: Sector 30, Faridabad - HSPCB",2026-02-09T13:16:01.952385,0.261,19,30.49,0.98,13,2,94.0,103.0,211,38.0
+Faridabad,"CPCB Station: New Industrial Town, Faridabad - HSPCB",2026-02-09T13:16:03.480478,0.717,19,30.49,0.98,13,2,192.0,133.0,355,25.0
+Faridabad,"CPCB Station: Sector 11, Faridabad - HSPCB",2026-02-09T13:16:05.396022,0.1,19,30.49,0.98,13,2,211.0,158.0,370,31.0
+Meerut,"CPCB Station: Pallavpuram Phase 2, Meerut - UPPCB",2026-02-09T13:16:08.549708,0.263,19,30.49,0.98,13,2,214.0,147.0,372,25.0
+Meerut,"CPCB Station: Ganga Nagar, Meerut - UPPCB",2026-02-09T13:16:10.209085,0.668,19,30.49,0.98,13,2,124.0,130.0,303,52.0
+Meerut,"CPCB Station: Jai Bhim Nagar, Meerut - UPPCB",2026-02-09T13:16:14.456429,1.076,60,25.0,5.0,13,2,215.0,179.0,373,39.0
+Rajkot,"CPCB Station: Mavdi, Rajkot - Nexteng Enviro ",2026-02-09T13:16:29.413206,0.432,19,30.49,0.98,13,2,136.0,138.0,312,52.0
+Varanasi,"CPCB Station: Ardhali Bazar, Varanasi - UPPCB",2026-02-09T13:16:36.646819,0.229,19,30.49,0.98,13,2,52.0,63.0,86,42.0
+Varanasi,"CPCB Station: IESD Banaras Hindu University, Varanasi - UPPCB",2026-02-09T13:16:38.111022,0.283,19,30.49,0.98,13,2,29.0,64.0,64,2.0
+Varanasi,"CPCB Station: Bhelupur, Varanasi - UPPCB",2026-02-09T13:16:39.595489,0.248,19,30.49,0.98,13,2,95.0,83.0,214,8.0
+Srinagar,"CPCB Station: Rajbagh, Srinagar - JKPCC",2026-02-09T13:16:42.942305,0.675,19,30.49,0.98,13,2,23.0,37.0,38,0.0
+Srinagar,"CPCB Station: Khunmoh, Srinagar - JKPCC",2026-02-09T13:16:51.301399,0.799,19,30.49,0.98,13,2,47.0,36.0,78,14.0
+Aurangabad,"CPCB Station: MIDC Chilkalthana, Aurangabad - MPCB",2026-02-09T13:17:02.857531,0.615,19,30.49,0.98,13,2,84.0,101.0,179,51.0
+Aurangabad,"CPCB Station: Rachnakar Colony, Aurangabad - MPCB",2026-02-09T13:17:04.477448,0.82,19,30.49,0.98,13,2,101.0,97.0,235,47.0
+Aurangabad,"CPCB Station: More Chowk Waluj, Aurangabad - MPCB",2026-02-09T13:17:05.994099,0.15,19,30.49,0.98,13,2,86.0,89.0,186,19.0
+Dhanbad,"CPCB Station: Sardar Patel Nagar, Dhanbad - JSPCB",2026-02-09T13:17:08.988240,0.676,19,30.49,0.98,13,2,65.0,92.0,114,52.0
+Amritsar,"CPCB Station: Golden Temple, Amritsar - PPCB",2026-02-09T13:17:12.466931,0.656,19,30.49,0.98,13,2,54.0,74.0,89,12.0
+Navi Mumbai,"CPCB Station: Nerul, Navi Mumbai - MPCB",2026-02-09T13:17:15.794255,0.1,19,30.49,0.98,13,2,139.0,113.0,314,64.0
+Navi Mumbai,"CPCB Station: Sanpada, Navi Mumbai - MPCB",2026-02-09T13:17:17.344011,0.174,19,30.49,0.98,13,2,138.0,140.0,314,14.0
+Navi Mumbai,"CPCB Station: Tondare-Taloja, Navi Mumbai - MPCB",2026-02-09T13:17:19.091193,0.296,19,30.49,0.98,13,2,129.0,101.0,307,37.0
+Navi Mumbai,"CPCB Station: Kopripada-Vashi, Navi Mumbai - MPCB",2026-02-09T13:17:20.943645,0.332,19,30.49,0.98,13,2,120.0,133.0,300,46.0
+Navi Mumbai,"CPCB Station: Mahape, Navi Mumbai - MPCB",2026-02-09T13:17:22.709591,0.388,19,30.49,0.98,13,2,74.0,127.0,145,85.0
+Navi Mumbai,"CPCB Station: Sector-2E Kalamboli, Navi Mumbai - MPCB",2026-02-09T13:17:24.420630,0.539,19,30.49,0.98,13,2,74.0,94.0,145,42.0
+Allahabad,System Failure (Mock Data),2026-02-09T13:17:28.536784,0.312,19,30.49,0.98,13,2,60.0,100.0,120,40.0
+Howrah,"CPCB Station: Belur Math, Howrah - WBPCB",2026-02-09T13:17:32.703053,0.263,19,30.49,0.98,13,2,135.0,171.0,311,90.0
+Howrah,"CPCB Station: Ghusuri, Howrah - WBPCB",2026-02-09T13:17:34.898801,0.361,19,30.49,0.98,13,2,186.0,162.0,350,24.0
+Howrah,"CPCB Station: Dasnagar, Howrah - WBPCB",2026-02-09T13:17:37.304768,0.58,19,30.49,0.98,13,2,95.0,112.0,214,61.0
+Howrah,"CPCB Station: Padmapukur, Howrah - WBPCB",2026-02-09T13:17:39.394956,0.202,19,30.49,0.98,13,2,151.0,170.0,324,96.0
+Howrah,"CPCB Station: Botanical Garden, Howrah - WBPCB",2026-02-09T13:17:42.446445,0.185,19,30.49,0.98,13,2,106.0,102.0,252,38.0
+Ranchi,System Failure (Mock Data),2026-02-09T13:17:46.900873,1.055,19,30.49,0.98,13,2,60.0,100.0,120,40.0
+Gwalior,"CPCB Station: City Center, Gwalior - MPPCB",2026-02-09T13:17:50.912589,0.514,19,30.49,0.98,13,2,79.0,82.0,162,79.0
+Gwalior,"CPCB Station: Maharaj Bada, Gwalior - MPPCB",2026-02-09T13:17:52.840961,0.2,19,30.49,0.98,13,2,71.0,109.0,135,13.0
+Jabalpur,"CPCB Station: Suhagi, Jabalpur - JMC",2026-02-09T13:17:56.469810,0.522,19,30.49,0.98,13,2,61.0,71.0,101,47.0
+Jabalpur,"CPCB Station: Govindh Bhavan Colony, Jabalpur - JMC",2026-02-09T13:17:58.132641,0.457,19,30.49,0.98,13,2,50.0,59.0,83,11.0
+Jabalpur,"CPCB Station: Marhatal, Jabalpur - MPPCB",2026-02-09T13:17:59.711635,0.667,19,30.49,0.98,13,2,95.0,106.0,214,40.0
+Jabalpur,"CPCB Station: Gupteshwar, Jabalpur - JMC",2026-02-09T13:18:01.438075,0.444,19,30.49,0.98,13,2,64.0,58.0,111,33.0
+Coimbatore,"CPCB Station: PSG College of Arts and Science, Coimbatore - TNPCB",2026-02-09T13:18:04.791063,0.925,19,30.49,0.98,13,2,168.0,100.0,337,10.0
+Coimbatore,"CPCB Station: SIDCO Kurichi, Coimbatore - TNPCB",2026-02-09T13:18:06.371166,0.311,19,30.49,0.98,13,2,88.0,77.0,193,4.0
+Vijayawada,"CPCB Station: Rajiv Nagar, Vijayawada - APPCB",2026-02-09T13:18:09.723611,0.456,19,30.49,0.98,13,2,62.0,72.0,104,22.0
+Vijayawada,"CPCB Station: Kanuru, Vijayawada - APPCB",2026-02-09T13:18:11.227992,0.695,19,30.49,0.98,13,2,60.0,57.0,100,25.0
+Vijayawada,"CPCB Station: HB Colony, Vijayawada - APPCB",2026-02-09T13:18:12.632583,0.711,19,30.49,0.98,13,2,75.0,72.0,148,17.0
+Jodhpur,"CPCB Station: Mandor, Jodhpur - RSPCB",2026-02-09T13:18:16.884879,0.669,19,30.49,0.98,13,2,84.0,108.0,179,19.0
+Jodhpur,"CPCB Station: Samrat Ashok Udhyan, Jodhpur - RSPCB",2026-02-09T13:18:18.476357,0.592,19,30.49,0.98,13,2,114.0,152.0,279,60.0
+Jodhpur,"CPCB Station: Digari Kalan, Jodhpur - RSPCB",2026-02-09T13:18:20.042292,0.506,19,30.49,0.98,13,2,97.0,158.0,221,48.0
+Jodhpur,"CPCB Station: Collectorate, Jodhpur - RSPCB",2026-02-09T13:18:21.656733,0.859,19,30.49,0.98,13,2,67.0,70.0,121,36.0
+Jodhpur,"CPCB Station: Jhalamand, Jodhpur - RSPCB",2026-02-09T13:18:23.553079,0.436,19,30.49,0.98,13,2,94.0,142.0,211,39.0

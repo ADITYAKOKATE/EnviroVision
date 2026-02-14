@@ -1,0 +1,16 @@
+{
+  "features": [
+    "aod",
+    "temp",
+    "humidity",
+    "wind_speed",
+    "hour",
+    "month"
+  ],
+  "metrics": {
+    "rmse": 5.925606500168477,
+    "r2": 0.9629828164523947
+  },
+  "trained_at": "2026-02-09T15:06:12.754032",
+  "dataset_size": 250
+}

@@ -1,0 +1,12 @@
+--- Testing Signup ---
+Signup Status: 201
+Signup Response Data Keys: [ 'status', 'token', 'data' ]
+✅ User found in res.data.data.user
+
+--- Testing Login ---
+Login Status: 200
+✅ User found in res.data.data.user
+
+--- Testing Error Handling ---
+Error Response Body: { status: 'fail', message: 'Invalid credentials.' }
+✅ Error message found in res.data.message
